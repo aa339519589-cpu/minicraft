@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+<title>MiniCraft - 体素沙盒</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- 准星 -->
+  <div id="crosshair"></div>
+
+  <!-- 快捷栏 -->
+  <div id="hotbar"></div>
+
+  <!-- 手机端控制 -->
+  <div id="mobileUI">
+    <div id="moveJoystick">
+      <div id="joystickKnob"></div>
+    </div>
+    <div id="lookArea"></div>
+    <div id="actionButtons">
+      <div class="abtn" id="btnJump">跳</div>
+      <div class="abtn" id="btnFly">飞</div>
+      <div class="abtn" id="btnBreak">挖</div>
+      <div class="abtn" id="btnPlace">放</div>
+    </div>
+  </div>
+
+  <!-- 调试信息 -->
+  <div id="debug"></div>
+
+  <!-- 提示信息 -->
+  <div id="toast"></div>
+
+  <!-- 开始遮罩 -->
+  <div id="overlay">
+    <div class="panel">
+      <h1>MiniCraft</h1>
+      <p class="sub">一个用 Three.js 写的浏览器体素沙盒</p>
+      <div class="keys">
+        <div><b>WASD</b> 移动</div>
+        <div><b>空格</b> 跳跃</div>
+        <div><b>Shift</b> 加速</div>
+        <div><b>鼠标</b> 视角</div>
+        <div><b>左键</b> 破坏方块</div>
+        <div><b>右键</b> 放置方块</div>
+        <div><b>滚轮/1-9</b> 切换方块</div>
+        <div><b>F</b> 切换飞行</div>
+        <div><b>R</b> 重新生成世界</div>
+      </div>
+      <button id="playBtn">点击开始</button>
+      <p class="hint">点击后进入鼠标锁定模式，按 Esc 退出</p>
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
